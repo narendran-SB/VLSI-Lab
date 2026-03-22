@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      naren
+HostName                       JANA-LAPTOP
+ProcessIdentifier              2520
+ProcessCreationTime_UTC        1770607152
+ProcessCreationTime_Readable   Mon Feb  9 08:49:12 2026 India Standard Time
+AppIdentifier                  OA File System Design Manager
+OSType                         win32
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         C:\Users\naren.JANA-LAPTOP\Desktop\New folder\inverter\inverter\VV1\schematic\sch.oa.cdslck
+TimeEditLocked                 Mon Feb  9 08:56:05 2026 India Standard Time

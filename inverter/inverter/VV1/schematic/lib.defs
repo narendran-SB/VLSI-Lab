@@ -1,0 +1,4 @@
+DEFINE schematic schematic
+ASSIGN schematic libMode shared
+DEFINE new_lib new_lib
+ASSIGN new_lib libMode shared
